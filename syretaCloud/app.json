@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "id": "syretaMultiUpdate",
+  "name": "syretaMultiUpdate",
+  "tagline": "Adressen aller Server mit einer Methode aufrufen",
+  "category": "Deployment",
+  "exe": "syretaMultiUpdate.exe",
+  "upgradeCode": "E42C70F9-3CEE-4A6A-9C60-60D6D1B89F02",
+  "registryKey": "Software\\syreta\\syretaMultiUpdate",
+  "updateManifest": "syretamultiupdate-update.json",
+  "dataFolder": "syretaMultiUpdate",
+  "extensions": false,
+  "vpn": "shared"
+}
